@@ -42,8 +42,6 @@ Input/Output : This component is responsible for connecting Domain to the webpag
 Authentication : This component is responsible for the authentication of a user. 
 
 # Project Structure
-
-Briefly explain the purpose of the main directories and files.
 ```
 andyzhan.gamebox/
         domain
