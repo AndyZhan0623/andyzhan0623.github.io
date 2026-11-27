@@ -1,6 +1,7 @@
 # Game Box
 
 This is a web application with a stateless server of a game box in which a user can play several games. I intend to make this a game platform in which multiple users can play and interact in the same game, but I have not learned how the server can actively communicate with the clients. I believe that I can achieve the goal in the future with WebSocket. 
+Note: I do not use AI in this project at all. The main purpose of this project is to learn programming and computer science.
 
 # Games
 
